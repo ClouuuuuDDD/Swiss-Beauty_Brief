@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swiss Beauty — Strategic Outreach Deck | Kunj Harjai · Summer 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ================================================================
+   EDITORIAL VELOCITY × SWISS BEAUTY
+   Design Tokens
+================================================================ */
+:root {
+  --ev-primary:   #C8002A;   /* Swiss Beauty Crimson */
+  --ev-secondary: #FF4D7D;   /* Indian Pink */
+  --ev-accent:    #FF8C42;   /* Warm Amber */
+  --ev-dark:      #1A1A1A;
+  --ev-paper:     #FFFFFF;
+  --ev-border:    4px solid #1A1A1A;
+  --ev-shadow:    6px 6px 0px #1A1A1A;
+  --ev-shadow-lg: 8px 8px 0px #1A1A1A;
+  --ff-display:   'Bricolage Grotesque', sans-serif;
+  --ff-body:      'Inter', sans-serif;
+  --ff-mono:      'Space Mono', monospace;
+  --ease-out:     cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;border-radius:0!important;}
+html{scroll-behavior:smooth;}
+body{background:#FFF;font-family:var(--ff-body);color:var(--ev-dark);overflow-x:hidden;}
+
+/* ---- REVEAL ---- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .5s var(--ease-out),transform .5s var(--ease-out);}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+/* ---- SECTION BASE ---- */
+.section{background:#FFFFFF;padding:80px 64px;position:relative;border-bottom:var(--ev-border);}
+
+/* ---- TYPOGRAPHY ---- */
+h1,h2,h3,h4{font-family:var(--ff-display);font-weight:800;line-height:1.05;color:var(--ev-dark);}
+
+/* ---- TAGS ---- */
+.tag{font-family:var(--ff-mono);font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--ev-primary);border:2px solid var(--ev-primary);display:inline-block;padding:4px 12px;margin-bottom:24px;}
+
+/* ---- HOVER ---- */
+.hov{transition:transform .1s linear,box-shadow .1s linear;}
+.hov:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #1A1A1A!important;}
+
+/* ---- STAMPS ---- */
+.stamp{display:inline-flex;align-items:center;justify-content:center;text-align:center;background:var(--ev-primary);border:var(--ev-border);font-family:var(--ff-display);font-weight:800;color:#FFF;text-transform:uppercase;line-height:1.15;letter-spacing:.03em;}
+
+/* ---- TICKER ---- */
+.ticker-wrap{overflow:hidden;border-top:var(--ev-border);border-bottom:var(--ev-border);background:var(--ev-primary);padding:10px 0;}
+.ticker-inner{display:flex;white-space:nowrap;animation:marquee 32s linear infinite;}
+.ticker-inner:hover{animation-play-state:paused;}
+.ticker-item{font-family:var(--ff-mono);font-size:13px;font-weight:700;color:#FFF;text-transform:uppercase;letter-spacing:.08em;padding:0 28px;flex-shrink:0;}
+.ticker-item::after{content:' ✦ ';opacity:.5;}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---- NAV ---- */
+.slide-nav{position:fixed;right:20px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:200;}
+.ndot{width:10px;height:10px;border:2px solid var(--ev-dark);background:#FFF;cursor:pointer;transition:background .2s,transform .2s;}
+.ndot.active{background:var(--ev-primary);transform:scale(1.3);}
+
+/* ================================================================
+   S1 · HERO
+================================================================ */
+#hero-origin{display:flex;flex-direction:column;padding:0;border-bottom:var(--ev-border);}
+.hero-main{display:grid;grid-template-columns:5fr 7fr;min-height:100vh;}
+.hero-left{padding:64px;display:flex;flex-direction:column;justify-content:space-between;border-right:var(--ev-border);background:#FFF;}
+.hero-eyebrow{font-family:var(--ff-mono);font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--ev-primary);margin-bottom:20px;}
+.hero-h1{font-size:clamp(60px,7.5vw,104px);font-weight:800;line-height:1.0;color:var(--ev-dark);margin-bottom:24px;}
+.hero-h1 em{font-style:normal;color:var(--ev-primary);}
+.hero-sub{font-size:15px;line-height:1.7;color:#444;max-width:380px;margin-bottom:40px;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:16px;}
+.stat-box{border:var(--ev-border);box-shadow:var(--ev-shadow);padding:14px 20px;background:#FFF;}
+.stat-box .v{font-family:var(--ff-mono);font-size:24px;font-weight:700;color:var(--ev-primary);display:block;}
+.stat-box .l{font-family:var(--ff-mono);font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:#777;}
+.hero-right{padding:56px 64px;background:#FFF;display:flex;flex-direction:column;justify-content:center;gap:48px;position:relative;}
+.chart-kicker{font-family:var(--ff-mono);font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#777;margin-bottom:14px;}
+.rev-bars{display:flex;flex-direction:column;gap:12px;}
+.rbar-row{display:flex;align-items:center;gap:12px;}
+.rbar-yr{font-family:var(--ff-mono);font-size:11px;width:44px;flex-shrink:0;}
+.rbar-track{flex:1;height:38px;background:#f2f2f2;border:2px solid var(--ev-dark);position:relative;overflow:hidden;}
+.rbar-fill{height:100%;width:0;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;transition:width 1.1s var(--ease-out);}
+.rbar-val{font-family:var(--ff-mono);font-size:11px;font-weight:700;color:#FFF;white-space:nowrap;}
+.channel-row{display:flex;gap:16px;}
+.ch-box{border:var(--ev-border);box-shadow:var(--ev-shadow);padding:20px;flex:1;min-width:120px;}
+.ch-pct{font-family:var(--ff-mono);font-size:36px;font-weight:700;}
+.ch-lbl{font-family:var(--ff-mono);font-size:9px;text-transform:uppercase;letter-spacing:.08em;opacity:.7;margin-top:4px;}
+.hero-stamp{position:absolute;top:32px;right:48px;}
+@keyframes stampPop{from{transform:scale(0) rotate(-12deg);opacity:0}to{transform:scale(1) rotate(-8deg);opacity:1}}
+
+/* ================================================================
+   S2 · USER & GROWTH
+================================================================ */
+#user-analysis{background:#FFF;}
+.grid-2x2{display:grid;grid-template-columns:1fr 1fr;border:var(--ev-border);box-shadow:var(--ev-shadow-lg);margin-top:40px;}
+.cell{padding:32px;border:2px solid var(--ev-dark);background:#FFF;position:relative;}
+.cell-kicker{font-family:var(--ff-mono);font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#777;margin-bottom:20px;}
+/* pie */
+.pie-wrap{display:flex;gap:24px;align-items:center;}
+.pie-legend{display:flex;flex-direction:column;gap:10px;}
+.pleg-item{display:flex;align-items:center;gap:8px;}
+.pleg-swatch{width:12px;height:12px;border:2px solid var(--ev-dark);flex-shrink:0;}
+.pleg-lbl{font-family:var(--ff-mono);font-size:9px;text-transform:uppercase;letter-spacing:.05em;}
+.pleg-val{font-family:var(--ff-mono);font-size:11px;font-weight:700;color:var(--ev-primary);}
+/* vbar */
+.vbar-chart{display:flex;align-items:flex-end;gap:8px;height:140px;border-bottom:2px solid var(--ev-dark);padding-bottom:36px;position:relative;}
+.vbar-col{display:flex;flex-direction:column;align-items:center;gap:4px;flex:1;height:100%;justify-content:flex-end;position:relative;}
+.vbar-num{font-family:var(--ff-mono);font-size:10px;font-weight:700;}
+.vbar-fill{width:100%;background:var(--ev-primary);border:2px solid var(--ev-dark);height:0;transition:height 1s var(--ease-out);}
+.vbar-fill.c2{background:var(--ev-secondary);}
+.vbar-fill.c3{background:var(--ev-dark);}
+.vbar-fill.c4{background:var(--ev-accent);}
+.vbar-fill.c5{background:#aaa;}
+.vbar-lbl{font-family:var(--ff-mono);font-size:8.5px;text-transform:uppercase;text-align:center;width:100%;position:absolute;bottom:-32px;letter-spacing:.03em;}
+/* hbar */
+.hbar-chart{display:flex;flex-direction:column;gap:10px;}
+.hbar-row{display:flex;align-items:center;gap:10px;}
+.hbar-lbl{font-family:var(--ff-mono);font-size:9px;text-transform:uppercase;letter-spacing:.05em;width:80px;flex-shrink:0;line-height:1.3;}
+.hbar-track{flex:1;height:26px;background:#f2f2f2;border:2px solid var(--ev-dark);overflow:hidden;position:relative;}
+.hbar-fill{height:100%;width:0;display:flex;align-items:center;padding-left:8px;transition:width 1s var(--ease-out);}
+.hbar-fill-val{font-family:var(--ff-mono);font-size:10px;font-weight:700;color:#FFF;}
+
+/* ================================================================
+   S3 · COMPETITIVE
+================================================================ */
+#competitive-landscape{background:#FFF;}
+.comp-layout{display:grid;grid-template-columns:58fr 42fr;gap:40px;margin-top:40px;align-items:start;}
+.comp-matrix-card{border:var(--ev-border);box-shadow:var(--ev-shadow-lg);padding:40px;background:#FFF;}
+.comp-matrix-area{position:relative;width:100%;padding-top:88%;}
+.comp-matrix-inner{position:absolute;inset:32px 8px 48px 40px;}
+.qlabel{position:absolute;font-family:var(--ff-mono);font-size:8.5px;text-transform:uppercase;letter-spacing:.07em;color:rgba(0,0,0,.22);font-weight:700;line-height:1.3;}
+.q-tl{top:4px;left:4px;}.q-tr{top:4px;right:4px;text-align:right;}
+.q-bl{bottom:4px;left:4px;}.q-br{bottom:4px;right:4px;text-align:right;}
+.caxis{position:absolute;background:var(--ev-dark);}
+.caxis-x{left:0;right:0;bottom:50%;height:2px;}
+.caxis-y{top:0;bottom:0;left:50%;width:2px;}
+.cmarker{position:absolute;}
+.cdot{border:3px solid var(--ev-dark);box-shadow:3px 3px 0 var(--ev-dark);transform:translate(-50%,-50%) scale(0);transition:transform .5s var(--ease-out);position:relative;z-index:2;}
+.cdot.visible{transform:translate(-50%,-50%) scale(1);}
+.cdot.swiss{width:22px;height:22px;background:var(--ev-primary);}
+.cdot.sugar{width:16px;height:16px;background:var(--ev-secondary);}
+.cdot.glamm{width:16px;height:16px;background:var(--ev-accent);}
+.cdot.lakme{width:16px;height:16px;background:#666;}
+.cdot.clrbar{width:14px;height:14px;background:#aaa;}
+.cname{font-family:var(--ff-mono);font-size:8.5px;font-weight:700;text-transform:uppercase;white-space:nowrap;position:absolute;top:100%;left:50%;transform:translateX(-50%);padding-top:6px;letter-spacing:.05em;}
+.feat-col{display:flex;flex-direction:column;gap:16px;}
+.feat-card{border:var(--ev-border);box-shadow:var(--ev-shadow);padding:20px;background:#FFF;}
+.feat-table{width:100%;border-collapse:collapse;}
+.feat-table td{padding:5px 4px;border-bottom:1px solid #eee;vertical-align:middle;}
+.feat-table tr:last-child td{border-bottom:none;}
+.feat-brand{font-family:var(--ff-mono);font-size:9px;text-transform:uppercase;letter-spacing:.05em;color:#555;}
+.badge{font-family:var(--ff-mono);font-size:9px;padding:2px 6px;border:1px solid;display:inline-block;}
+.by{background:var(--ev-primary);color:#FFF;border-color:var(--ev-dark);}
+.bp{background:var(--ev-secondary);color:#FFF;border-color:var(--ev-dark);}
+.ba{background:var(--ev-accent);color:#FFF;border-color:var(--ev-dark);}
+.bn{background:#f0f0f0;color:#aaa;border-color:#ddd;}
+
+/* ================================================================
+   S4 · SWOT
+================================================================ */
+#swot-analysis{background:#FFF;}
+.swot-layout{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px;align-items:start;}
+.swot-grid{display:grid;grid-template-columns:1fr 1fr;border:var(--ev-border);box-shadow:var(--ev-shadow-lg);}
+.squad{padding:28px;border:2px solid var(--ev-dark);}
+.squad.S{background:rgba(200,0,42,.04);}
+.squad.W{background:rgba(255,77,125,.04);}
+.squad.O{background:rgba(255,140,66,.04);}
+.squad.T{background:rgba(26,26,26,.04);}
+.squad-letter{font-family:var(--ff-display);font-size:44px;font-weight:800;line-height:1;margin-bottom:6px;opacity:.14;}
+.squad.S .squad-letter{color:var(--ev-primary);}
+.squad.W .squad-letter{color:var(--ev-secondary);}
+.squad.O .squad-letter{color:var(--ev-accent);}
+.squad.T .squad-letter{color:var(--ev-dark);}
+.squad-title{font-family:var(--ff-display);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px;}
+.squad ul{list-style:none;display:flex;flex-direction:column;gap:7px;}
+.squad li{font-size:11px;line-height:1.45;color:#333;padding-left:14px;position:relative;}
+.squad li::before{content:'→';position:absolute;left:0;color:var(--ev-primary);font-size:10px;}
+.squad.W li::before{color:var(--ev-secondary);}
+.squad.O li::before{color:var(--ev-accent);}
+.squad.T li::before{color:var(--ev-dark);}
+.drivers{display:flex;flex-direction:column;gap:16px;}
+.driver{border:var(--ev-border);box-shadow:var(--ev-shadow);background:#FFF;}
+.driver-bar{height:6px;}
+.driver-bar.d1{background:var(--ev-primary);}
+.driver-bar.d2{background:var(--ev-secondary);}
+.driver-bar.d3{background:var(--ev-accent);}
+.driver-body{padding:20px;}
+.driver-type{font-family:var(--ff-mono);font-size:9px;text-transform:uppercase;letter-spacing:.12em;color:#777;margin-bottom:6px;}
+.driver-head{font-family:var(--ff-display);font-size:15px;font-weight:700;line-height:1.2;margin-bottom:8px;}
+.driver-signal{font-size:11px;line-height:1.55;color:#444;margin-bottom:10px;}
+.driver-dir{font-family:var(--ff-mono);font-size:9.5px;color:var(--ev-primary);font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-top:1px solid #eee;padding-top:8px;}
+
+/* ================================================================
+   S5 · INSIGHT + OPPORTUNITIES
+================================================================ */
+#insight-opportunities{background:#FFF;}
+.insight-box{border:var(--ev-border);box-shadow:var(--ev-shadow-lg);padding:48px;background:var(--ev-dark);position:relative;margin-top:40px;margin-bottom:40px;}
+.insight-kicker{font-family:var(--ff-mono);font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--ev-primary);margin-bottom:24px;}
+.insight-text{font-family:var(--ff-display);font-size:clamp(19px,2vw,26px);font-weight:700;color:#FFF;line-height:1.5;max-width:920px;}
+.insight-text em{font-style:normal;color:var(--ev-secondary);}
+.insight-stamp{position:absolute;top:-20px;right:48px;animation:stampPop .5s var(--ease-out) .4s both;}
+.opp-row{display:grid;grid-template-columns:1fr 1fr 1fr;border:var(--ev-border);box-shadow:var(--ev-shadow-lg);}
+.opp-card{border:2px solid var(--ev-dark);padding:32px;background:#FFF;}
+.opp-num{font-family:var(--ff-mono);font-size:48px;font-weight:700;opacity:.12;line-height:1;margin-bottom:14px;}
+.opp-card:nth-child(1) .opp-num{color:var(--ev-primary);}
+.opp-card:nth-child(2) .opp-num{color:var(--ev-secondary);}
+.opp-card:nth-child(3) .opp-num{color:var(--ev-accent);}
+.opp-ztag{font-family:var(--ff-mono);font-size:9px;text-transform:uppercase;letter-spacing:.12em;border:1px solid;display:inline-block;padding:2px 8px;margin-bottom:12px;}
+.opp-card:nth-child(1) .opp-ztag{color:var(--ev-primary);border-color:var(--ev-primary);}
+.opp-card:nth-child(2) .opp-ztag{color:var(--ev-secondary);border-color:var(--ev-secondary);}
+.opp-card:nth-child(3) .opp-ztag{color:var(--ev-accent);border-color:var(--ev-accent);}
+.opp-title{font-family:var(--ff-display);font-size:17px;font-weight:700;line-height:1.2;margin-bottom:10px;}
+.opp-q{font-size:12px;line-height:1.6;color:#444;margin-bottom:14px;}
+.opp-metric{font-family:var(--ff-mono);font-size:9px;color:#888;text-transform:uppercase;letter-spacing:.07em;border-top:1px solid #eee;padding-top:10px;margin-bottom:8px;}
+.opp-sw{font-size:11px;font-weight:600;line-height:1.5;color:var(--ev-dark);}
+
+/* ================================================================
+   S6 · CTA
+================================================================ */
+#contact-cta{background:#FFF;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:80px 64px;}
+.cta-card{border:var(--ev-border);box-shadow:var(--ev-shadow-lg);background:#FFF;max-width:880px;width:100%;position:relative;}
+.cta-top-bar{height:8px;background:var(--ev-primary);border-bottom:var(--ev-border);}
+.cta-inner{padding:56px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:start;}
+.cta-itag{font-family:var(--ff-mono);font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:var(--ev-primary);border:1px solid var(--ev-primary);display:inline-block;padding:3px 10px;margin-bottom:24px;}
+.cta-msg{font-size:16px;line-height:1.75;color:#333;margin-bottom:32px;max-width:480px;}
+.cta-name{font-family:var(--ff-display);font-size:36px;font-weight:800;margin-bottom:14px;}
+.cta-detail{display:flex;flex-direction:column;gap:6px;}
+.cta-detail span{font-family:var(--ff-mono);font-size:13px;color:#444;letter-spacing:.02em;}
+.cta-btns{display:flex;flex-direction:column;gap:12px;min-width:210px;align-self:center;}
+.cta-btn{border:var(--ev-border);padding:15px 24px;font-family:var(--ff-display);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;cursor:pointer;text-align:center;text-decoration:none;display:block;box-shadow:var(--ev-shadow);transition:transform .1s linear,box-shadow .1s linear;}
+.cta-btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #1A1A1A;}
+.cta-btn.prim{background:var(--ev-primary);color:#FFF;}
+.cta-btn.sec{background:#FFF;color:var(--ev-dark);}
+.cta-hook{position:absolute;bottom:-16px;right:48px;animation:stampPop .5s var(--ease-out) .8s both;}
+.cta-footer{margin-top:48px;text-align:center;font-family:var(--ff-mono);font-size:10px;color:#bbb;text-transform:uppercase;letter-spacing:.1em;line-height:1.6;}
+
+/* ================================================================
+   RESPONSIVE
+================================================================ */
+@media(max-width:900px){
+  .section{padding:48px 28px;}
+  .hero-main{grid-template-columns:1fr;}
+  .hero-right{border-top:var(--ev-border);}
+  .comp-layout,.swot-layout,.opp-row{grid-template-columns:1fr;}
+  .grid-2x2{grid-template-columns:1fr;}
+  .cta-inner{grid-template-columns:1fr;}
+  .slide-nav{display:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================ NAV -->
+<nav class="slide-nav" aria-label="Slide navigation">
+  <div class="ndot active" onclick="goTo('hero-origin')" title="Hero"></div>
+  <div class="ndot" onclick="goTo('user-analysis')" title="User & Growth"></div>
+  <div class="ndot" onclick="goTo('competitive-landscape')" title="Competitive"></div>
+  <div class="ndot" onclick="goTo('swot-analysis')" title="SWOT"></div>
+  <div class="ndot" onclick="goTo('insight-opportunities')" title="Insight"></div>
+  <div class="ndot" onclick="goTo('contact-cta')" title="CTA"></div>
+</nav>
+
+<!-- ================================================================
+     SLIDE 1 · HERO & HOOK
+================================================================ -->
+<section id="hero-origin">
+  <div class="hero-main">
+    <!-- LEFT -->
+    <div class="hero-left">
+      <div>
+        <div class="hero-eyebrow reveal">Strategic Product & Growth Analysis · Summer 2026</div>
+        <h1 class="hero-h1 reveal" style="transition-delay:.08s">
+          Swiss<br>Beauty's<br><em>Next</em><br>₹317 Cr
+        </h1>
+        <p class="hero-sub reveal" style="transition-delay:.16s">
+          India's most distributed, bootstrapped color cosmetics brand has ₹383 Cr, 25,500 touchpoints, and 1,500 SKUs. Here's the product and growth map to ₹700 Cr.
+        </p>
+      </div>
+      <div class="hero-stats reveal" style="transition-delay:.24s">
+        <div class="stat-box hov">
+          <span class="v">₹383 Cr</span>
+          <span class="l">Revenue FY25</span>
+        </div>
+        <div class="stat-box hov">
+          <span class="v">59%</span>
+          <span class="l">Rev CAGR</span>
+        </div>
+        <div class="stat-box hov">
+          <span class="v">1,500+</span>
+          <span class="l">SKUs</span>
+        </div>
+        <div class="stat-box hov">
+          <span class="v">550+</span>
+          <span class="l">Cities</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="hero-right">
+      <!-- Stamp -->
+      <div class="hero-stamp">
+        <div class="stamp" style="width:114px;height:114px;font-size:11px;padding:14px;transform:rotate(-8deg);animation:stampPop .6s var(--ease-out) .9s both;">
+          100%<br>BOOT-<br>STRAPPED
+        </div>
+      </div>
+
+      <!-- Revenue bars -->
+      <div class="reveal">
+        <div class="chart-kicker">Revenue Trajectory (₹ Crore)</div>
+        <div class="rev-bars" id="rev-bars">
+          <div class="rbar-row">
+            <span class="rbar-yr">FY22</span>
+            <div class="rbar-track">
+              <div class="rbar-fill" data-target="16" style="background:var(--ev-dark);">
+                <span class="rbar-val">~₹100 Cr</span>
+              </div>
+            </div>
+          </div>
+          <div class="rbar-row">
+            <span class="rbar-yr">FY23</span>
+            <div class="rbar-track">
+              <div class="rbar-fill" data-target="32" style="background:var(--ev-accent);">
+                <span class="rbar-val">~₹196 Cr</span>
+              </div>
+            </div>
+          </div>
+          <div class="rbar-row">
+            <span class="rbar-yr">FY24</span>
+            <div class="rbar-track">
+              <div class="rbar-fill" data-target="56" style="background:var(--ev-secondary);">
+                <span class="rbar-val">₹312 Cr</span>
+              </div>
+            </div>
+          </div>
+          <div class="rbar-row">
+            <span class="rbar-yr">FY25</span>
+            <div class="rbar-track">
+              <div class="rbar-fill" data-target="72" style="background:var(--ev-primary);">
+                <span class="rbar-val">₹383 Cr</span>
+              </div>
+            </div>
+          </div>
+          <div class="rbar-row">
+            <span class="rbar-yr">FY26 ◎</span>
+            <div class="rbar-track" style="border-style:dashed;background:rgba(200,0,42,.06);">
+              <div class="rbar-fill" data-target="100" style="background:repeating-linear-gradient(45deg,#C8002A 0,#C8002A 4px,#e06070 4px,#e06070 8px);">
+                <span class="rbar-val">₹700 Cr Target</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Channel split -->
+      <div class="reveal" style="transition-delay:.1s">
+        <div class="chart-kicker">Revenue Channel Split</div>
+        <div class="channel-row">
+          <div class="ch-box" style="background:var(--ev-dark);border:var(--ev-border);box-shadow:var(--ev-shadow);">
+            <div class="ch-pct" style="color:#FFF;">75%</div>
+            <div class="ch-lbl" style="color:rgba(255,255,255,.6);">Offline / General Trade</div>
+          </div>
+          <div class="ch-box" style="background:var(--ev-primary);border:var(--ev-border);box-shadow:var(--ev-shadow);">
+            <div class="ch-pct" style="color:#FFF;">25%</div>
+            <div class="ch-lbl" style="color:rgba(255,255,255,.65);">Online + D2C</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category mix -->
+      <div class="reveal" style="transition-delay:.18s">
+        <div class="chart-kicker">Revenue by Category</div>
+        <div style="display:flex;gap:0;border:var(--ev-border);">
+          <div style="flex:35;background:var(--ev-primary);padding:10px 12px;border-right:2px solid var(--ev-dark);">
+            <div style="font-family:var(--ff-mono);font-size:14px;font-weight:700;color:#FFF;">35%</div>
+            <div style="font-family:var(--ff-mono);font-size:8px;text-transform:uppercase;color:rgba(255,255,255,.7);letter-spacing:.06em;">Face</div>
+          </div>
+          <div style="flex:35;background:var(--ev-secondary);padding:10px 12px;border-right:2px solid var(--ev-dark);">
+            <div style="font-family:var(--ff-mono);font-size:14px;font-weight:700;color:#FFF;">35%</div>
+            <div style="font-family:var(--ff-mono);font-size:8px;text-transform:uppercase;color:rgba(255,255,255,.7);letter-spacing:.06em;">Lips</div>
+          </div>
+          <div style="flex:20;background:var(--ev-accent);padding:10px 12px;border-right:2px solid var(--ev-dark);">
+            <div style="font-family:var(--ff-mono);font-size:14px;font-weight:700;color:#FFF;">20%</div>
+            <div style="font-family:var(--ff-mono);font-size:8px;text-transform:uppercase;color:rgba(255,255,255,.7);letter-spacing:.06em;">Eye</div>
+          </div>
+          <div style="flex:10;background:var(--ev-dark);padding:10px 12px;">
+            <div style="font-family:var(--ff-mono);font-size:14px;font-weight:700;color:#FFF;">10%</div>
+            <div style="font-family:var(--ff-mono);font-size:8px;text-transform:uppercase;color:rgba(255,255,255,.6);letter-spacing:.06em;">Nail+Brush</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker-inner">
+      <span class="ticker-item">₹383 Cr Revenue FY25</span>
+      <span class="ticker-item">1,500+ SKUs</span>
+      <span class="ticker-item">25,500 Retail Touchpoints</span>
+      <span class="ticker-item">550+ Cities</span>
+      <span class="ticker-item">59% Revenue CAGR</span>
+      <span class="ticker-item">100% Bootstrapped</span>
+      <span class="ticker-item">India's First Holographic Eyeliner · ₹449</span>
+      <span class="ticker-item">₹700 Cr Target FY26</span>
+      <span class="ticker-item">Taapsee Pannu · Brand Ambassador</span>
+      <span class="ticker-item">Face 35% · Lips 35% · Eye 20%</span>
+      <span class="ticker-item">Zepto AI Campaign · Mar 2026</span>
+      <span class="ticker-item">Swiss Beauty Select · Premium Line</span>
+      <span class="ticker-item">Swiss Beauty Craze · Gen Z Line</span>
+      <!-- dupe for seamless loop -->
+      <span class="ticker-item">₹383 Cr Revenue FY25</span>
+      <span class="ticker-item">1,500+ SKUs</span>
+      <span class="ticker-item">25,500 Retail Touchpoints</span>
+      <span class="ticker-item">550+ Cities</span>
+      <span class="ticker-item">59% Revenue CAGR</span>
+      <span class="ticker-item">100% Bootstrapped</span>
+      <span class="ticker-item">India's First Holographic Eyeliner · ₹449</span>
+      <span class="ticker-item">₹700 Cr Target FY26</span>
+      <span class="ticker-item">Taapsee Pannu · Brand Ambassador</span>
+      <span class="ticker-item">Face 35% · Lips 35% · Eye 20%</span>
+      <span class="ticker-item">Zepto AI Campaign · Mar 2026</span>
+      <span class="ticker-item">Swiss Beauty Select · Premium Line</span>
+      <span class="ticker-item">Swiss Beauty Craze · Gen Z Line</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     SLIDE 2 · USER & GROWTH ANALYSIS
+================================================================ -->
+<section id="user-analysis" class="section">
+  <div class="tag">Slide 02 — User &amp; Growth Analysis</div>
+  <h2 style="font-size:clamp(34px,4vw,54px);max-width:700px;" class="reveal">Who Buys. How They're Won. Why They Stay.</h2>
+
+  <div class="grid-2x2">
+    <!-- TL: PIE — Acquisition Channels -->
+    <div class="cell reveal">
+      <div class="cell-kicker">Acquisition Channel Mix (Est.)</div>
+      <div class="pie-wrap">
+        <svg id="pie-svg" width="148" height="148" viewBox="0 0 148 148" style="flex-shrink:0;"></svg>
+        <div class="pie-legend">
+          <div class="pleg-item">
+            <div class="pleg-swatch" style="background:var(--ev-primary);"></div>
+            <div><div class="pleg-lbl">Influencer / Social</div><div class="pleg-val">38%</div></div>
+          </div>
+          <div class="pleg-item">
+            <div class="pleg-swatch" style="background:var(--ev-dark);"></div>
+            <div><div class="pleg-lbl">Offline / General Trade</div><div class="pleg-val">30%</div></div>
+          </div>
+          <div class="pleg-item">
+            <div class="pleg-swatch" style="background:var(--ev-secondary);"></div>
+            <div><div class="pleg-lbl">Marketplace SEO</div><div class="pleg-val">18%</div></div>
+          </div>
+          <div class="pleg-item">
+            <div class="pleg-swatch" style="background:var(--ev-accent);"></div>
+            <div><div class="pleg-lbl">D2C Organic + Q-Comm</div><div class="pleg-val">14%</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TR: VERTICAL BARS — Conversion Triggers -->
+    <div class="cell reveal" style="transition-delay:.1s">
+      <div class="cell-kicker">First-Purchase Conversion Triggers (Index)</div>
+      <div style="position:relative;">
+        <div class="vbar-chart" id="vbar-chart">
+          <div class="vbar-col">
+            <span class="vbar-num">82</span>
+            <div class="vbar-fill" data-h="82"></div>
+            <span class="vbar-lbl" style="left:0;width:100%;text-align:center;font-size:8px;">Price /<br>Value</span>
+          </div>
+          <div class="vbar-col">
+            <span class="vbar-num">76</span>
+            <div class="vbar-fill c2" data-h="76"></div>
+            <span class="vbar-lbl" style="left:0;width:100%;text-align:center;font-size:8px;">Shade<br>Range</span>
+          </div>
+          <div class="vbar-col">
+            <span class="vbar-num">71</span>
+            <div class="vbar-fill c3" data-h="71"></div>
+            <span class="vbar-lbl" style="left:0;width:100%;text-align:center;font-size:8px;">Influencer<br>Trust</span>
+          </div>
+          <div class="vbar-col">
+            <span class="vbar-num">63</span>
+            <div class="vbar-fill c4" data-h="63"></div>
+            <span class="vbar-lbl" style="left:0;width:100%;text-align:center;font-size:8px;">Ratings &amp;<br>Reviews</span>
+          </div>
+          <div class="vbar-col">
+            <span class="vbar-num">45</span>
+            <div class="vbar-fill c5" data-h="45"></div>
+            <span class="vbar-lbl" style="left:0;width:100%;text-align:center;font-size:8px;">Bundles<br>/ Kits</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BL: HISTOGRAM — Retention Drivers -->
+    <div class="cell reveal" style="transition-delay:.2s">
+      <div class="cell-kicker">Repeat-Purchase Retention Drivers (Score)</div>
+      <div class="hbar-chart" id="hbar-chart">
+        <div class="hbar-row">
+          <span class="hbar-lbl">New<br>Launches</span>
+          <div class="hbar-track">
+            <div class="hbar-fill" data-w="88" style="background:var(--ev-primary);">
+              <span class="hbar-fill-val">88</span>
+            </div>
+          </div>
+        </div>
+        <div class="hbar-row">
+          <span class="hbar-lbl">Shade<br>Expansion</span>
+          <div class="hbar-track">
+            <div class="hbar-fill" data-w="79" style="background:var(--ev-secondary);">
+              <span class="hbar-fill-val">79</span>
+            </div>
+          </div>
+        </div>
+        <div class="hbar-row">
+          <span class="hbar-lbl">Q-Comm<br>Access</span>
+          <div class="hbar-track">
+            <div class="hbar-fill" data-w="72" style="background:var(--ev-dark);">
+              <span class="hbar-fill-val">72</span>
+            </div>
+          </div>
+        </div>
+        <div class="hbar-row">
+          <span class="hbar-lbl">UGC &amp;<br>Community</span>
+          <div class="hbar-track">
+            <div class="hbar-fill" data-w="61" style="background:var(--ev-accent);">
+              <span class="hbar-fill-val">61</span>
+            </div>
+          </div>
+        </div>
+        <div class="hbar-row">
+          <span class="hbar-lbl">Loyalty /<br>Rewards</span>
+          <div class="hbar-track">
+            <div class="hbar-fill" data-w="48" style="background:#999;">
+              <span class="hbar-fill-val">48</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BR: USER SEGMENT MATRIX -->
+    <div class="cell reveal" style="transition-delay:.3s">
+      <div class="cell-kicker">User Segment Matrix (Income × Trend-Index)</div>
+      <svg id="seg-matrix" width="100%" viewBox="0 0 320 200" style="overflow:visible;">
+        <!-- Axes -->
+        <line x1="30" y1="10" x2="30" y2="170" stroke="#1A1A1A" stroke-width="2"/>
+        <line x1="30" y1="170" x2="310" y2="170" stroke="#1A1A1A" stroke-width="2"/>
+        <!-- Axis labels -->
+        <text x="30" y="185" font-family="Space Mono" font-size="8" fill="#888" text-anchor="start">← LOW INCOME</text>
+        <text x="310" y="185" font-family="Space Mono" font-size="8" fill="#888" text-anchor="end">HIGH INCOME →</text>
+        <text font-family="Space Mono" font-size="8" fill="#888" text-anchor="start" transform="translate(18, 170) rotate(-90)">← PRACTICAL</text>
+        <text font-family="Space Mono" font-size="8" fill="#888" text-anchor="end" transform="translate(18, 10) rotate(-90)">TREND-LED →</text>
+        <!-- Markers -->
+        <!-- Shade Explorer: low-mid income, high trend -->
+        <circle cx="110" cy="30" r="9" fill="#C8002A" stroke="#1A1A1A" stroke-width="2" class="sdot" style="transform-origin:110px 30px;transform:scale(0);transition:transform .5s var(--ease-out) .15s"/>
+        <text x="110" y="50" font-family="Space Mono" font-size="7.5" fill="#1A1A1A" text-anchor="middle" font-weight="700">SHADE EXPLORER</text>
+        <text x="110" y="60" font-family="Space Mono" font-size="6.5" fill="#888" text-anchor="middle">Gen Z · Trend-First</text>
+        <!-- Value Seeker: low income, practical -->
+        <circle cx="75" cy="140" r="9" fill="#FF8C42" stroke="#1A1A1A" stroke-width="2" class="sdot" style="transform-origin:75px 140px;transform:scale(0);transition:transform .5s var(--ease-out) .3s"/>
+        <text x="75" y="158" font-family="Space Mono" font-size="7.5" fill="#1A1A1A" text-anchor="middle" font-weight="700">VALUE SEEKER</text>
+        <text x="75" y="168" font-family="Space Mono" font-size="6.5" fill="#888" text-anchor="middle">Price-Conscious</text>
+        <!-- Loyalty Advocate: mid-high income, trend-led -->
+        <circle cx="220" cy="40" r="9" fill="#FF4D7D" stroke="#1A1A1A" stroke-width="2" class="sdot" style="transform-origin:220px 40px;transform:scale(0);transition:transform .5s var(--ease-out) .45s"/>
+        <text x="220" y="58" font-family="Space Mono" font-size="7.5" fill="#1A1A1A" text-anchor="middle" font-weight="700">LOYALTY ADVOCATE</text>
+        <text x="220" y="68" font-family="Space Mono" font-size="6.5" fill="#888" text-anchor="middle">Repeat Buyer · Referrer</text>
+        <!-- Tier2/3 First-Timer: low income, mid-practical -->
+        <circle cx="65" cy="105" r="9" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="2" class="sdot" style="transform-origin:65px 105px;transform:scale(0);transition:transform .5s var(--ease-out) .6s"/>
+        <text x="80" y="103" font-family="Space Mono" font-size="7.5" fill="#1A1A1A" text-anchor="start" font-weight="700">TIER2/3 FIRST-TIMER</text>
+        <text x="80" y="113" font-family="Space Mono" font-size="6.5" fill="#888" text-anchor="start">COD · Local Creator</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     SLIDE 3 · COMPETITIVE LANDSCAPE
+================================================================ -->
+<section id="competitive-landscape" class="section">
+  <div class="tag">Slide 03 — Competitive Landscape</div>
+  <h2 style="font-size:clamp(34px,4vw,54px);" class="reveal">Mapping the Color Cosmetics Arena</h2>
+
+  <div class="comp-layout">
+    <!-- LEFT: MATRIX -->
+    <div class="comp-matrix-card reveal">
+      <div style="font-family:var(--ff-mono);font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#777;margin-bottom:14px;">Price Positioning × Innovation Velocity</div>
+      <div class="comp-matrix-area">
+        <div class="comp-matrix-inner" id="comp-matrix">
+          <!-- Quadrant backgrounds -->
+          <div style="position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;">
+            <div style="background:rgba(200,0,42,.04);border-right:1px dashed #ddd;border-bottom:1px dashed #ddd;"></div>
+            <div style="background:rgba(200,0,42,.07);border-bottom:1px dashed #ddd;"></div>
+            <div style="background:rgba(26,26,26,.02);border-right:1px dashed #ddd;"></div>
+            <div style="background:rgba(26,26,26,.04);"></div>
+          </div>
+          <!-- Quadrant labels -->
+          <div class="qlabel q-tl">Value<br>Trendsetter</div>
+          <div class="qlabel q-tr">Premium<br>Trendsetter</div>
+          <div class="qlabel q-bl">Value<br>Follower</div>
+          <div class="qlabel q-br">Premium<br>Follower</div>
+          <!-- Axes -->
+          <div class="caxis caxis-x"></div>
+          <div class="caxis caxis-y"></div>
+          <!-- Axis edge labels -->
+          <div style="position:absolute;bottom:-28px;left:0;right:0;display:flex;justify-content:space-between;">
+            <span style="font-family:var(--ff-mono);font-size:9px;color:#888;text-transform:uppercase;">← Value</span>
+            <span style="font-family:var(--ff-mono);font-size:9px;color:#888;text-transform:uppercase;">Premium →</span>
+          </div>
+          <div style="position:absolute;left:-44px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;">
+            <span style="font-family:var(--ff-mono);font-size:9px;color:#888;text-transform:uppercase;writing-mode:vertical-lr;transform:rotate(180deg);">Trend-Setter</span>
+            <span style="font-family:var(--ff-mono);font-size:9px;color:#888;text-transform:uppercase;writing-mode:vertical-lr;transform:rotate(180deg);">Trend-Follower</span>
+          </div>
+          <!-- SWISS BEAUTY: Value-leaning, High Trend-Setter -->
+          <div class="cmarker" style="left:28%;top:20%;">
+            <div class="cdot swiss"></div>
+            <div class="cname" style="color:var(--ev-primary);">Swiss Beauty ★</div>
+          </div>
+          <!-- SUGAR: Mid-value, High Trend-Setter -->
+          <div class="cmarker" style="left:52%;top:17%;">
+            <div class="cdot sugar"></div>
+            <div class="cname">SUGAR</div>
+          </div>
+          <!-- MyGlamm: Mid-premium, Mid-innovation -->
+          <div class="cmarker" style="left:62%;top:40%;">
+            <div class="cdot glamm"></div>
+            <div class="cname">MyGlamm</div>
+          </div>
+          <!-- Colorbar: Premium, Mid -->
+          <div class="cmarker" style="left:74%;top:47%;">
+            <div class="cdot clrbar"></div>
+            <div class="cname">Colorbar</div>
+          </div>
+          <!-- Lakme: Premium, Trend-Follower -->
+          <div class="cmarker" style="left:76%;top:65%;">
+            <div class="cdot lakme"></div>
+            <div class="cname">Lakmé</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: FEATURE CARDS -->
+    <div class="feat-col reveal" style="transition-delay:.15s">
+      <div class="feat-card hov">
+        <div style="font-family:var(--ff-mono);font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#777;margin-bottom:14px;">Feature Snapshot</div>
+        <table class="feat-table">
+          <thead>
+            <tr>
+              <td style="font-family:var(--ff-mono);font-size:8px;color:#aaa;text-transform:uppercase;padding-bottom:8px;">Feature</td>
+              <td style="font-family:var(--ff-mono);font-size:8px;color:var(--ev-primary);text-transform:uppercase;padding-bottom:8px;text-align:left;">Swiss</td>
+              <td style="font-family:var(--ff-mono);font-size:8px;color:var(--ev-secondary);text-transform:uppercase;padding-bottom:8px;text-align:left;">SUGAR</td>
+              <td style="font-family:var(--ff-mono);font-size:8px;color:var(--ev-accent);text-transform:uppercase;padding-bottom:8px;text-align:left;">MyGlamm</td>
+              <td style="font-family:var(--ff-mono);font-size:8px;color:#888;text-transform:uppercase;padding-bottom:8px;text-align:left;">Lakmé</td>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="feat-brand">Shade Range Depth</td>
+              <td><span class="badge by">★★★</span></td>
+              <td><span class="badge bp">★★</span></td>
+              <td><span class="badge bp">★★</span></td>
+              <td><span class="badge bn">★</span></td>
+            </tr>
+            <tr>
+              <td class="feat-brand">Influencer Scale</td>
+              <td><span class="badge by">HIGH</span></td>
+              <td><span class="badge by">HIGH</span></td>
+              <td><span class="badge bp">MED</span></td>
+              <td><span class="badge bn">LOW</span></td>
+            </tr>
+            <tr>
+              <td class="feat-brand">Offline Touchpoints</td>
+              <td><span class="badge by">25K+</span></td>
+              <td><span class="badge bn">5K+</span></td>
+              <td><span class="badge bn">10K+</span></td>
+              <td><span class="badge by">30K+</span></td>
+            </tr>
+            <tr>
+              <td class="feat-brand">Innovation Cadence</td>
+              <td><span class="badge by">HIGH</span></td>
+              <td><span class="badge by">HIGH</span></td>
+              <td><span class="badge bp">MED</span></td>
+              <td><span class="badge bn">LOW</span></td>
+            </tr>
+            <tr>
+              <td class="feat-brand">Q-Commerce</td>
+              <td><span class="badge bp">MED</span></td>
+              <td><span class="badge by">HIGH</span></td>
+              <td><span class="badge bn">LOW</span></td>
+              <td><span class="badge bp">MED</span></td>
+            </tr>
+            <tr>
+              <td class="feat-brand">VC Funded</td>
+              <td><span class="badge bn">NO ✓</span></td>
+              <td><span class="badge by">YES</span></td>
+              <td><span class="badge by">YES</span></td>
+              <td><span class="badge by">YES</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="feat-card hov" style="background:var(--ev-primary);">
+        <div style="font-family:var(--ff-mono);font-size:9px;color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.12em;margin-bottom:8px;">Swiss Beauty's Moat</div>
+        <div style="font-family:var(--ff-display);font-size:17px;font-weight:800;color:#FFF;line-height:1.25;margin-bottom:10px;">Widest SKU range + deepest offline reach — zero VC dilution</div>
+        <div style="font-size:12px;color:rgba(255,255,255,.78);line-height:1.55;">No competitor in value-beauty matches 1,500 SKUs across 25,500 touchpoints while staying profitable and 100% bootstrapped.</div>
+      </div>
+
+      <div class="feat-card hov">
+        <div style="font-family:var(--ff-mono);font-size:9px;color:#888;text-transform:uppercase;letter-spacing:.12em;margin-bottom:8px;">Exploitable Competitive Gap</div>
+        <div style="font-family:var(--ff-display);font-size:15px;font-weight:700;line-height:1.2;margin-bottom:8px;">Q-Commerce + Premium Perception</div>
+        <div style="font-size:11px;color:#444;line-height:1.55;">SUGAR owns the q-commerce-native consumer. Swiss Beauty Select's skinceutical story (Hilurip tech, Vitamin E, derm-tested) can recapture premium intent — at half the CAC of funded rivals.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     SLIDE 4 · SWOT + GROWTH DRIVERS
+================================================================ -->
+<section id="swot-analysis" class="section">
+  <div class="tag">Slide 04 — SWOT + Growth Drivers</div>
+  <h2 style="font-size:clamp(34px,4vw,54px);" class="reveal">Strengths to Lever. Gaps to Close.</h2>
+
+  <div class="swot-layout">
+    <!-- SWOT -->
+    <div class="swot-grid reveal">
+      <div class="squad S">
+        <div class="squad-letter">S</div>
+        <div class="squad-title">Strengths</div>
+        <ul>
+          <li>₹383 Cr bootstrapped — capital efficiency proven at scale with positive EBITDA trajectory</li>
+          <li>India's widest color cosmetics SKU portfolio (1,500+ spanning 5 categories)</li>
+          <li>25,500 offline touchpoints across 550+ cities — no funded D2C competitor matches this</li>
+          <li>First-in-India innovations: holographic eyeliner (₹449), dual-color eyeliner, Hilurip technology</li>
+        </ul>
+      </div>
+      <div class="squad W">
+        <div class="squad-letter">W</div>
+        <div class="squad-title">Weaknesses</div>
+        <ul>
+          <li>75% offline mix limits D2C data flywheel and direct margin capture</li>
+          <li>Premium perception gap vs SUGAR among urban Gen Z — brand skews "affordable," not "aspirational"</li>
+          <li>Under-indexed on q-commerce vs category leaders (SUGAR, Nykaa-native brands)</li>
+          <li>No VC war chest constrains paid marketing scale vs funded rivals in FY26</li>
+        </ul>
+      </div>
+      <div class="squad O">
+        <div class="squad-letter">O</div>
+        <div class="squad-title">Opportunities</div>
+        <ul>
+          <li>Skincare-infused makeup (₹2,500 Cr+ addressable) — Select line already launched</li>
+          <li>Tier 2/3 penetration — 400M+ new-to-beauty consumers; vernacular creator ecosystem</li>
+          <li>Beauty q-commerce surged 240% YoY in FY24 — Swiss Beauty still underpenetrated</li>
+          <li>Indian diaspora in GCC + SEA — India-formulated, globally resonant, ₹500+ Cr opportunity</li>
+        </ul>
+      </div>
+      <div class="squad T">
+        <div class="squad-letter">T</div>
+        <div class="squad-title">Threats</div>
+        <ul>
+          <li>Funded rivals (SUGAR raised new round Aug 2025) scaling paid marketing aggressively</li>
+          <li>Platform dependency — Nykaa/Amazon take 20-30% commission; q-comm platforms take 18-22%</li>
+          <li>Dupe culture accelerating — viral products replicated in 30-60 days by low-cost competitors</li>
+          <li>Global brands (L'Oréal, Maybelline) pricing down into mid-market, compressing differentiation</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- DRIVERS -->
+    <div class="drivers reveal" style="transition-delay:.15s">
+      <div class="driver hov">
+        <div class="driver-bar d1"></div>
+        <div class="driver-body">
+          <div class="driver-type">Product Driver</div>
+          <div class="driver-head">Skinceutical Storytelling for Swiss Beauty Select</div>
+          <div class="driver-signal">Select's Hilurip + Vitamin E formulations position Swiss Beauty at the skincare-makeup intersection — the fastest-growing global beauty segment. Derm-tested + vegan claims unlock premium shelf placement and 2.5x higher ASP vs. core line.</div>
+          <div class="driver-dir">→ Target ₹100 Cr from Select by FY27 · Nykaa Luxe shelf + EBO premium bays · Monthly shade-drop cadence</div>
+        </div>
+      </div>
+
+      <div class="driver hov">
+        <div class="driver-bar d2"></div>
+        <div class="driver-body">
+          <div class="driver-type">User Driver</div>
+          <div class="driver-head">Q-Commerce-Native Gen Z Acquisition</div>
+          <div class="driver-signal">Beauty q-comm surged 240% in FY24. Swiss Beauty's Zepto AI campaign for Jelly Verse Glow Stick (Mar 2026) proves the playbook. Scale it: 10-minute impulse delivery + micro-influencer tutorials = zero-friction discovery → purchase loop for Craze line.</div>
+          <div class="driver-dir">→ 3X q-commerce SKU assortment · 50+ regional micro-influencer partnerships/quarter · ₹99 impulse trial packs</div>
+        </div>
+      </div>
+
+      <div class="driver hov">
+        <div class="driver-bar d3"></div>
+        <div class="driver-body">
+          <div class="driver-type">Market Driver</div>
+          <div class="driver-head">Vernacular Creator Commerce for Tier 2/3</div>
+          <div class="driver-signal">55% of Swiss Beauty revenue comes from offline non-metro markets. The unlock: pair distribution strength with a proprietary vernacular creator network (Hindi, Tamil, Telugu, Bengali) driving discovery → trial → loyalty loops — a bootstrapped brand's answer to VC-backed influencer war chests.</div>
+          <div class="driver-dir">→ "Swiss Beauty Creator Studio" · 1,000+ regional creators · COD-friendly ₹99 trial packs · 25 new Tier-2 EBOs</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     SLIDE 5 · CORE INSIGHT + OPPORTUNITY ZONES
+================================================================ -->
+<section id="insight-opportunities" class="section">
+  <div class="tag">Slide 05 — Core Insight + Opportunity Zones</div>
+  <h2 style="font-size:clamp(34px,4vw,54px);" class="reveal">The Non-Obvious Unlock</h2>
+
+  <!-- INSIGHT BOX -->
+  <div class="insight-box reveal" style="transition-delay:.1s">
+    <div class="insight-stamp">
+      <div class="stamp" style="width:100px;height:100px;font-size:10px;padding:12px;transform:rotate(9deg);">KEY<br>INSIGHT</div>
+    </div>
+    <div class="insight-kicker">Core Strategic Insight</div>
+    <p class="insight-text">
+      Swiss Beauty has <em>built India's most distributed, bootstrapped color cosmetics brand</em> (₹383 Cr, 25,500 touchpoints, 1,500 SKUs) but operates as a <em>volume champion in a market pivoting to value-premium</em>. The unlock is evolving from mass distribution hero to <em>India's precision beauty platform</em> — using <em>skincare-infused innovation</em> (Select), <em>q-commerce-native Gen Z acquisition</em> (Craze + Zepto AI), and a <em>proprietary regional creator ecosystem</em> to capture the next ₹317 Cr of growth without a single rupee of external capital.
+    </p>
+  </div>
+
+  <!-- OPPORTUNITY CARDS -->
+  <div class="opp-row reveal" style="transition-delay:.2s">
+    <div class="opp-card hov">
+      <div class="opp-num">01</div>
+      <div class="opp-ztag">Zone 1 · Product</div>
+      <div class="opp-title">Swiss Beauty Select as a ₹200 Cr Premium Engine</div>
+      <p class="opp-q">Can skinceutical storytelling — Hilurip tech, derm-tested claims, Vitamin E — reposition Swiss Beauty from "affordable" to "accessibly aspirational," unlocking premium shelf placement and 2.5x ASP on the Select line?</p>
+      <div class="opp-metric">Success Metric · ₹100 Cr from Select by FY27 · ASP 2.5x vs core · Nykaa Luxe listing</div>
+      <div class="opp-sw">So What: Launch Select-exclusive monthly shade drops. Partner with dermatologists for clinical content. Separate Select EBO bays — not mixed with general range. Price Select at ₹499–₹1,200 vs core ₹149–₹499.</div>
+    </div>
+
+    <div class="opp-card hov">
+      <div class="opp-num">02</div>
+      <div class="opp-ztag">Zone 2 · Channel</div>
+      <div class="opp-title">Blinkit Beauty Counter — Q-Commerce Native Strategy</div>
+      <p class="opp-q">With beauty q-commerce at 240% YoY growth and Swiss Beauty under-indexed vs SUGAR, can a "Blinkit Beauty Counter" model — impulse-native SKUs, AI-led campaigns (proven via Zepto), sub-₹200 trial packs — 10X q-commerce revenue by FY27?</p>
+      <div class="opp-metric">Success Metric · 3X active q-comm SKUs · 15% of online rev from q-comm by FY27 · 5-min reorder rate</div>
+      <div class="opp-sw">So What: Curate 50 "10-minute beauty" SKUs. Replicate Zepto AI campaign playbook on Blinkit + Swiggy Instamart. Bundle with micro-influencer tutorials at point of discovery.</div>
+    </div>
+
+    <div class="opp-card hov">
+      <div class="opp-num">03</div>
+      <div class="opp-ztag">Zone 3 · Brand</div>
+      <div class="opp-title">1,000-Creator Vernacular Commerce Network</div>
+      <p class="opp-q">Given Swiss Beauty's 25,500 touchpoints across Tier 2/3 India, can a proprietary vernacular creator network (Hindi, Tamil, Telugu, Bengali) drive discovery → trial → loyalty loops — creating an unfunded brand's equivalent of a VC-backed influencer war chest?</p>
+      <div class="opp-metric">Success Metric · 1,000 active regional creators · 20% Tier 2/3 revenue uplift · ₹99 COD trial conversion &gt;40%</div>
+      <div class="opp-sw">So What: Launch "Swiss Beauty Creator Studio" — a proprietary platform with early access, incentives, and co-creation. Focus on beauty tutorials in local languages. Pair with COD-enabled ₹99 trial packs for first-timers.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     SLIDE 6 · CTA + CONTACT
+================================================================ -->
+<section id="contact-cta">
+  <div class="cta-card reveal hov">
+    <div class="cta-top-bar"></div>
+    <div class="cta-inner">
+      <div>
+        <div class="cta-itag">Summer 2026 · Product Internship</div>
+        <p class="cta-msg">
+          I'm currently looking for a product internship for Summer 2026, and would be excited to work on problems like this with your team.
+        </p>
+        <div class="cta-name">Kunj Harjai</div>
+        <div class="cta-detail">
+          <span>kunj.24141@sscbs.du.ac.in</span>
+          <span>+91 93 109 29 096</span>
+        </div>
+      </div>
+      <div class="cta-btns">
+        <a href="https://www.linkedin.com/in/kunjharjai/" class="cta-btn prim" target="_blank">LinkedIn</a>
+        <a href="https://calendly.com/kunjharjai13/30min" class="cta-btn sec" target="_blank">Schedule a chat</a>
+      </div>
+    </div>
+    <div class="cta-hook">
+      <div class="stamp" style="width:90px;height:90px;font-size:10px;padding:12px;transform:rotate(12deg);">LET'S<br>BUILD<br>THIS</div>
+    </div>
+  </div>
+
+  <div class="cta-footer">
+    Swiss Beauty × Kunj Harjai · Summer 2026<br>
+    Research sourced from public financial records (Tracxn, Tofler), Indian Retailer, Adgully,<br>
+    Exchange4media, Inc42, Taggbox, and media reports. All projections are directional estimates.
+  </div>
+</section>
+
+<!-- ================================================================
+     SCRIPTS
+================================================================ -->
+<script>
+// ---- REVEAL ON SCROLL ----
+const reveals = document.querySelectorAll('.reveal');
+const ro = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.08 });
+reveals.forEach(el => ro.observe(el));
+
+// ---- PIE CHART ----
+(function drawPie() {
+  const svg = document.getElementById('pie-svg');
+  if (!svg) return;
+  const segments = [
+    { pct: 38, color: '#C8002A' },
+    { pct: 30, color: '#1A1A1A' },
+    { pct: 18, color: '#FF4D7D' },
+    { pct: 14, color: '#FF8C42' }
+  ];
+  const cx = 74, cy = 74, r = 66;
+  let angle = -90, html = '';
+  segments.forEach(s => {
+    const a2 = angle + (s.pct / 100) * 360;
+    const x1 = cx + r * Math.cos(angle * Math.PI / 180);
+    const y1 = cy + r * Math.sin(angle * Math.PI / 180);
+    const x2 = cx + r * Math.cos(a2 * Math.PI / 180);
+    const y2 = cy + r * Math.sin(a2 * Math.PI / 180);
+    const lg = a2 - angle > 180 ? 1 : 0;
+    html += `<path d="M${cx},${cy} L${x1},${y1} A${r},${r},0,${lg},1,${x2},${y2}Z" fill="${s.color}" stroke="#FFF" stroke-width="2"/>`;
+    angle = a2;
+  });
+  svg.innerHTML = html;
+})();
+
+// ---- BAR ANIMATIONS ----
+function animateFills(container, prop) {
+  container.querySelectorAll('[data-' + prop + ']').forEach((el, i) => {
+    setTimeout(() => {
+      el.style[prop === 'h' ? 'height' : 'width'] = el.dataset[prop] + '%';
+    }, i * 100);
+  });
+}
+
+const barObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const id = e.target.id;
+    if (id === 'rev-bars') animateFills(e.target, 'target');
+    else if (id === 'vbar-chart') animateFills(e.target, 'h');
+    else if (id === 'hbar-chart') animateFills(e.target, 'w');
+    barObs.unobserve(e.target);
+  });
+}, { threshold: 0.3 });
+
+['rev-bars', 'vbar-chart', 'hbar-chart'].forEach(id => {
+  const el = document.getElementById(id);
+  if (el) barObs.observe(el);
+});
+
+// ---- COMPETITOR MARKERS ----
+const compObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.querySelectorAll('.cdot').forEach((d, i) => {
+      setTimeout(() => d.classList.add('visible'), i * 140);
+    });
+    compObs.unobserve(e.target);
+  });
+}, { threshold: 0.25 });
+const cm = document.getElementById('comp-matrix');
+if (cm) compObs.observe(cm);
+
+// ---- SEGMENT MATRIX DOTS ----
+const segObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.querySelectorAll('.sdot').forEach(d => {
+      d.style.transform = 'scale(1)';
+    });
+    segObs.unobserve(e.target);
+  });
+}, { threshold: 0.25 });
+const sm = document.getElementById('seg-matrix');
+if (sm) segObs.observe(sm);
+
+// ---- NAV DOTS ----
+const sectionIds = ['hero-origin','user-analysis','competitive-landscape','swot-analysis','insight-opportunities','contact-cta'];
+const dots = document.querySelectorAll('.ndot');
+
+function syncNav() {
+  let cur = 0;
+  sectionIds.forEach((id, i) => {
+    const el = document.getElementById(id);
+    if (el && el.getBoundingClientRect().top <= window.innerHeight * 0.6) cur = i;
+  });
+  dots.forEach((d, i) => d.classList.toggle('active', i === cur));
+}
+
+window.addEventListener('scroll', syncNav, { passive: true });
+
+function goTo(id) {
+  const el = document.getElementById(id);
+  if (el) el.scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+</body>
+</html>
